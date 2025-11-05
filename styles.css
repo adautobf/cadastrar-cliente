@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    margin-top: 50px;
+    margin-left: 10px;
+    margin-bottom: 30px;
+}
+
+input{
+    display: block;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    width: 300px;
+}
+
+button{
+    width: 200px;
+    height: 30px;
+    border-color:  rgb(38, 184, 38);;
+    border-radius: 20px;
+    color: white;
+    background-color: rgb(38, 184, 38);
+    margin-top: 30px;
+    margin-left: 10px;
+    display: block;
+}
+
+#del {
+    background-color: red;
+    border-color:  red;
+    display: inline;
+    width: 50px;
+}
+
+li{
+    margin-left: 10px;
+}
+
